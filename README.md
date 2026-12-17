@@ -38,7 +38,7 @@ flowchart LR
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Frontend** | React 19, Vite, Redux Toolkit, React Redux, React Router DOM, Axios, React Helmet Async, Leaflet (OpenStreetMap), CSS |
+| **Frontend** | React 19, Vite, Redux Toolkit, React Redux, React Router DOM, Axios, Leaflet (OpenStreetMap), CSS |
 | **Backend** | Node.js, Express 5, PostgreSQL (`pg` native SQL), Multer, CORS, dotenv |
 | **Database** | PostgreSQL 17 (`hotel_management` database, `hotels` table) |
 
